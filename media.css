@@ -1,0 +1,27 @@
+@media (max-width: 992px) {
+  html {
+    font-size: clamp(0.75rem, 0.4038rem + 0.8vw, 1rem);
+  }
+}
+@media (max-width: 768px) {
+  .parent {
+    display: flex;
+    flex-direction: column;
+  }
+  .subscription {
+    border-bottom-left-radius: 0px;
+  }
+  .why {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    p {
+        font-size: larger;
+    }
+  }
+  .parent div {
+    padding: 30px;
+  }
+  .community, .subscription, .why {
+    gap: 30px;
+  }
+}
